@@ -1,5 +1,5 @@
 const getUsersWithFriend =  (users, friendName) => 
-  users.filter(user => user.fiends  && user.friends.includes(friendName)); 
+  users.filter(user => user.friends  && user.friends.includes(friendName)); 
 
 
 
